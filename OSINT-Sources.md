@@ -11,7 +11,6 @@
     * [Current travel alerts issued by Department of State](http://travel.state.gov/_res/rss/TWs.xml)
     * [Current travel warnings issued by Department of State](http://travel.state.gov/_res/rss/TAs.xml)
     * [Current worldwide caution issued by Department of State](http://travel.state.gov/_res/rss/RSS_4787.xml)
-* OSAC
 * DHS
 * NCRIC
 * GOV.UK
