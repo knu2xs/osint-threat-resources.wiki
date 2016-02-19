@@ -5,6 +5,9 @@
 * BCD
 
 ## United States Federal and State
+* US State Department
+  * [Travel Warnings RSS Feed](http://travel.state.gov/_res/rss/TWs.xml)
+  * [Travel Travel Alerts RSS Feed](http://travel.state.gov/_res/rss/TAs.xml)
 * OSAC
 * DHS
 * NCRIC
