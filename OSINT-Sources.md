@@ -2,6 +2,11 @@
 
 * [RSS to GeoRSS converter using GeoNames](http://www.geonames.org/rss-to-georss-converter.html)
 
+## ArcGIS Online - Low Hanging Fruit
+* [US Weather Warnings](http://www.arcgis.com/home/item.html?id=853ea885657d47b2b9276bc9f88ca117)
+* [Federal User Community](http://www.arcgis.com/home/search.html?q=owner:Federal_User_Community)
+* 
+
 ## United States Federal and State
 * US State Department
   * [Department of State Developer Community](http://www.state.gov/developer/)
@@ -28,6 +33,8 @@
     Raw, but very rich API with a lot of data accessible.
   * [USDOI USGS Stream Gauges and Weather Stations on ArcGIS Online](https://www.arcgis.com/home/item.html?id=ede6b2f850b74d7bb1181befeadfecb9)
     Treasure trove.
+  * [USGS Hazard Server](http://rmgsc.cr.usgs.gov/ArcGIS/rest/services/)
+    This thing is paydirt. I have not yet had a chance to dig through it, but there is all kinds of stuff in there.
 * FEMA
   * [FEMA's National Flood Hazard Layer (Official)](http://www.arcgis.com/home/item.html?id=cbe088e7c8704464aa0fc34eb99e7f30)
     Good stuff ready to go.
