@@ -5,7 +5,6 @@
 ## ArcGIS Online - Low Hanging Fruit
 * [US Weather Warnings](http://www.arcgis.com/home/item.html?id=853ea885657d47b2b9276bc9f88ca117)
 * [Federal User Community](http://www.arcgis.com/home/search.html?q=owner:Federal_User_Community)
-* 
 
 ## United States Federal and State
 * US State Department
